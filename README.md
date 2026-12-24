@@ -82,6 +82,20 @@ The dashboard provides a visual overview of payment allocation performance, proc
 
 ![Payment Allocation KPI Dashboard](Dashboard.png)
 
+## Business Process Mapping
+
+### AS-IS Process
+
+The current payment allocation process relies heavily on manual activities, investigations, and exception handling.
+
+![AS-IS Flowchart](AS-IS%20payment%20allocation%20flowchart.png)
+
+### TO-BE Process
+
+The proposed process introduces automated validation, payment matching, structured exception management, and enhanced financial controls.
+
+![TO-BE Flowchart](To-be%20payment%20allocation%20flowchart.png)
+
 ## Proposed Process Improvements
 
 - Standardized remittance templates
