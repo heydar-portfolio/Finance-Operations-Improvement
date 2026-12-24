@@ -76,6 +76,12 @@ The analysis was conducted using a simulated dataset of 100 payment transactions
 
 Average processing time excludes pending payments.
 
+## KPI Dashboard
+
+The dashboard provides a visual overview of payment allocation performance, processing efficiency, and key operational indicators.
+
+![Payment Allocation KPI Dashboard](Dashboard.png)
+
 ## Proposed Process Improvements
 
 - Standardized remittance templates
