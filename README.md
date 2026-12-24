@@ -118,6 +118,11 @@ The proposed process introduces automated validation, payment matching, structur
 
 These targets represent proposed improvements, not actual implemented results.
 
+### Project Files
+
+- [Download the completed Excel analysis workbook](02_Data_Collection/Payment_Allocation_Analysis_Final.xlsx)
+- [View the original synthetic dataset](02_Data_Collection/Payment_Allocation_Dataset%20%281%29.xlsx)
+
 ## Project Deliverables
 
 - Project Charter
